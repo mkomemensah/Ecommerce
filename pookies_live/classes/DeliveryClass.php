@@ -1,8 +1,8 @@
 <?php
 
 /*
- * AI Contribution: 5%
- * Independent Contribution: 95%
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
  *
  * AI-assisted sections:
  * - I used AI to help implement the delivery zone logic and understand how
