@@ -1,8 +1,8 @@
 <?php
 
 /*
- * AI Contribution: 40%
- * Independent Contribution: 60%
+ * AI Contribution: 100% AI written tests
+
  *
  * AI-assisted sections:
  * - I used AI as a learning and debugging assistant when working on the
@@ -17,7 +17,7 @@
  * - When tests failed, I shared the error messages and relevant code to help
  *   identify the source of the problem and understand how to correct it.
  *
- * Independently developed:
+ * I still did these Independently developed:
  * - Identifying the functionality that needed to be tested.
  * - Determining the expected behaviour of the application.
  * - Running the tests and reviewing their results.
