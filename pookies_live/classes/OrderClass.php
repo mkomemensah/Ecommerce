@@ -1,7 +1,7 @@
 <?php
 /*
- * AI Contribution: 15%
- * Independent Contribution: 85%
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
  *
  * AI-assisted sections:
  * - I identified what should happen after checkout, including creating an order,
