@@ -1,7 +1,7 @@
 <?php
 /*
- * AI Contribution: 10%
- * Independent Contribution: 90%
+ * AI Contribution: 35%
+ * Independent Contribution: 65%
  *
  * AI-assisted sections:
  * -
