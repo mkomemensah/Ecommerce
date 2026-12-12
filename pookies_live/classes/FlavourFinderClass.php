@@ -1,8 +1,8 @@
 <?php
 
 /*
- * AI Contribution: 10%
- * Independent Contribution: 90%
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
  *
  * AI-assisted sections:
  * - For the Flavour Finder, I used AI to help structure the questions, handle
