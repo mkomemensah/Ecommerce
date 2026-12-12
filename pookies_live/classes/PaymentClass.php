@@ -1,7 +1,7 @@
 <?php
 /*
- * AI Contribution: 20%
- * Independent Contribution: 80%
+ * AI Contribution: 35%
+ * Independent Contribution: 65%
  *
  * AI-assisted sections:
  * - I used AI to help me understand and implement the technical aspects of
