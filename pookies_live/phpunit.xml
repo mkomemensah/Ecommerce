@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- POOKIES tests. Run:  /Applications/XAMPP/xamppfiles/bin/php tools/phpunit.phar
+     Uses ONLY the separate pookies_test database (build it with: zsh tests/setup_test_db.sh). -->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/10.5/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         colors="true"
+         testdox="true"
+         cacheDirectory="tests/.phpunit.cache"
+         displayDetailsOnTestsThatTriggerWarnings="true">
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/unit</directory>
+        </testsuite>
+        <testsuite name="Integration">
+            <directory>tests/integration</directory>
+        </testsuite>
+    </testsuites>
+    <logging>
+        <testdoxText outputFile="tests/results.txt"/>
+        <testdoxHtml outputFile="tests/results.html"/>
+        <junit outputFile="tests/results.xml"/>
+    </logging>
+</phpunit>

@@ -1,0 +1,15 @@
+.env
+vendor/
+error/error.log
+uploads/products/*
+uploads/reviews/*
+!uploads/products/.gitkeep
+!uploads/reviews/.gitkeep
+receipts_pdf/
+.DS_Store
+error/cron.log
+tests/test.env
+tests/results.txt
+tests/.phpunit.cache/
+tests/results.html
+tests/results.xml

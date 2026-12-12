@@ -1,0 +1,38 @@
+# POOKIES - Apache hardening (XAMPP has AllowOverride enabled for htdocs by default)
+Options -Indexes
+# Lets the app confirm these rules are active (Admin > Settings warns if they are ignored).
+<IfModule mod_env.c>
+  SetEnv POOKIES_HTACCESS on
+</IfModule>
+<FilesMatch "^\.|\.(sql|md|log|example|lock|json|bak|old|orig|swp|tmp|ini|sh|dist|yml|yaml|txt)$|^(composer|package|phpunit)\.">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Hero video
+<IfModule mod_mime.c>
+  AddType video/webm .webm
+  AddType video/mp4 .mp4
+</IfModule>
+
+# Block hidden files/folders anywhere (.git, .env, .DS_Store ...) and refuse TRACE/TRACK
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\.(?!well-known/) - [F,L]
+  RewriteCond %{REQUEST_METHOD} ^(TRACE|TRACK)$ [NC]
+  RewriteRule .* - [F,L]
+</IfModule>
+ServerSignature Off
+
+# Same baseline headers for static files (images, CSS, JS, video) that PHP never touches
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header unset X-Powered-By
+</IfModule>

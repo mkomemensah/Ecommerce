@@ -1,0 +1,10 @@
+{
+  "name": "pookies/store",
+  "description": "POOKIES e-commerce platform (optional libraries only - the app also runs without Composer)",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "dompdf/dompdf": "^2.0",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}

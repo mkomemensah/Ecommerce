@@ -1,0 +1,65 @@
+/* menu turns into the button before the links run out of room (logged in bar is long) */
+@media (max-width: 1180px) {
+  .nav-toggle { display: block; }
+  .primary-nav { position: absolute; left: 0; right: 0; top: 100%; background: var(--cream); border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; gap: 0; padding: .5rem 1.25rem 1.25rem; display: none; box-shadow: var(--shadow); }
+  .primary-nav.is-open { display: flex; }
+  .primary-nav a, .nav-search { width: 100%; padding: .75rem 0; }
+  /* phone menu: search goes first, then thin lines between links instead of the big hover underline */
+  .nav-search { order: -1; padding: .5rem 0 .75rem; }
+  .nav-search input { width: 100%; padding: .7rem 1.1rem; }
+  .primary-nav > a, .primary-nav .nav-logout { border-bottom: 1px solid var(--line); }
+  .primary-nav > a:last-child { border-bottom: 0; }
+  .primary-nav .nav-logout { width: 100%; padding: .75rem 0; }
+  .primary-nav a::after { display: none; }
+  .primary-nav a:hover, .primary-nav a.active { font-weight: 600; }
+  .primary-nav a.active { padding-left: .6rem; box-shadow: inset 3px 0 0 var(--black); }
+  .site-header { position: sticky; }
+  .nav-bar { position: relative; }
+  .nav-toggle[aria-expanded=true] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle[aria-expanded=true] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded=true] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}
+@media (max-width: 860px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .toast-region { top: 70px; }
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-sidebar { position: static; height: auto; }
+}
+@media (max-width: 520px) {
+  .product-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .product-info { padding: .8rem; }
+  .product-info p { display: none; }
+  .hero { min-height: 70vh; }
+}
+@media (max-width: 760px) {
+  .hero-inner { display: block; } .hero-stage { display: none; }
+}
+@media (max-width: 900px) {
+  .account-layout, .product-detail, .cart-layout, .two-col, .cotw, .promo-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+  .account-sidebar { position: static; display: flex; flex-wrap: wrap; } .summary-card { position: static; }
+  .cart-line { grid-template-columns: 70px 1fr auto; } .cart-line > .qty-form, .cart-line > .line-total, .cart-line > form:last-child { grid-column: 2 / -1; } .cart-line img, .box-mini { width: 70px; height: 70px; }
+  .order-row { grid-template-columns: 1fr; } .pw-rules { grid-template-columns: 1fr; } .facts { grid-template-columns: 1fr; }
+}
+
+/* phones: cart icon next to the menu button */
+.cart-quick { display: none; position: relative; width: 44px; height: 44px; place-items: center; margin-left: auto; color: var(--black); }
+.cart-quick svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+.cart-quick .cart-count { position: absolute; top: 2px; right: 0; margin: 0; min-width: 18px; height: 18px; font-size: .66rem; }
+@media (max-width: 1180px) {
+  .cart-quick { display: grid; }
+  .nav-bar { gap: .2rem; }
+  /* js off: the menu button can't open anything, so just show the menu */
+  .no-js .nav-toggle { display: none; }
+  .no-js .primary-nav { display: flex; position: static; box-shadow: none; border: 0; padding: 0 0 1rem; }
+  .no-js .nav-bar { flex-wrap: wrap; }
+  .no-js .site-header { position: static; }   /* an open menu stuck to the top would cover half the screen */
+}
+/* phones: the video sits under the headline instead of vanishing, no tall empty band */
+@media (max-width: 760px) {
+  .hero { min-height: 0; }
+  .hero-inner { padding-block: 2.6rem 2.2rem; }
+  .hero-stage { display: grid; margin-top: 2rem; padding: 0; perspective: none; }
+  .hero-reel { width: 100%; aspect-ratio: 16 / 10; transform: none; }
+}
+/* the mini box lid swings out a little, keep it from making the page scroll sideways */
+.lab-promo { overflow-x: clip; }
