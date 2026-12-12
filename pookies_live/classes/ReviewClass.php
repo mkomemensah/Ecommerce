@@ -2,8 +2,8 @@
 
 
 /*
- * AI Contribution: 5%
- * Independent Contribution: 95%
+ * AI Contribution: 35%
+ * Independent Contribution: 65%
  *
  * AI-assisted sections:
  * - For the automatic review-checking functionality, I used AI to help work
