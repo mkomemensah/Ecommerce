@@ -1,8 +1,8 @@
 <?php
 
 /*
- * AI Contribution: 10%
- * Independent Contribution: 90%
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
  *
  * AI-assisted sections:
  *  * - I first established how customers should interact with the cart, including
