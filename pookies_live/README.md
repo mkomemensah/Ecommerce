@@ -18,9 +18,13 @@ It's written in plain PHP 8 with MySQL/MariaDB (PDO), using a class-based MVC st
    ```
    /Applications/XAMPP/xamppfiles/bin/php database/create_admin.php you@example.com "YourStrongPass#1" First Last
    ```
-6. Open `http://localhost/pookies/index.php?page=system_check`. Everything should be green.
+
+   Or you can directly use the admin account I created to log in (Check my report for all those details)
+
+   
+7. Open `http://localhost/pookies/index.php?page=system_check`. Everything should be green.
    Then open `?page=self_test`, which runs the main business rules on your machine.
-7. Log in at `http://localhost/pookies/index.php?page=login`. If you want the charts to have something to show, go to
+8. Log in at `http://localhost/pookies/index.php?page=login`. If you want the charts to have something to show, go to
    **Admin → Settings → Generate demo data**. Demo rows are labelled and can be removed again.
 
 Composer is optional. `composer install` adds Dompdf and PHPMailer, but the app has its own PDF writer and SMTP
