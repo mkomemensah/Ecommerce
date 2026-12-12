@@ -1,7 +1,7 @@
 <?php
 /*
- * AI Contribution: 20%
- * Independent Contribution: 80%
+ * AI Contribution: 35%
+ * Independent Contribution: 65%
  *
  * AI-assisted sections:
  * - For the database connection, I referred to one of our shoppn exercises
